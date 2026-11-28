@@ -120,21 +120,54 @@ I'm **Abdul Wasay**, an **Information Engineering Technology student at Foundati
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 Developer Milestones
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=wasayiqb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" />
+<a href="https://github.com/wasayiqb">
+<img src="https://img.shields.io/badge/GitHub-Explore_Repositories-181717?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-Learning_&_Building-00F7FF?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/FOCUS-Technology_&_Innovation-8B5CF6?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/JOURNEY-Continuous_Growth-22C55E?style=for-the-badge" />
+
+<br/><br/>
+
+| 🎯 Focus | 💡 Journey |
+|:---:|:---:|
+| Programming | Learning & Practicing |
+| Web Development | Exploring & Building |
+| Artificial Intelligence | Exploring New Technologies |
+| Software Development | Growing My Skills |
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=wasayiqb&bg_color=0D1117&color=00F7FF&line=7B2CFF&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Graph" width="100%" />
+<a href="https://github.com/wasayiqb">
+<img src="https://img.shields.io/badge/View_My_Contributions-GitHub_Profile-00F7FF?style=for-the-badge&logo=github&logoColor=black" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/wasayiqb?tab=repositories">
+<img src="https://img.shields.io/badge/Explore-Repositories-8B5CF6?style=for-the-badge&logo=github" />
+</a>
+
+<br/><br/>
+
+### 💻 Every commit is a step forward.
+
+<sub>Learning • Experimenting • Building • Improving</sub>
 
 </div>
 
